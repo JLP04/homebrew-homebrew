@@ -14,7 +14,7 @@ jobs:
         steps:
             - name: Set up Homebrew
               id: set-up-homebrew
-              uses: Homebrew/actions/setup-homebrew@61b401267256bb9c047d6d1481b176d5772a0ba7 # 2026.11.23.1
+              uses: Homebrew/actions/setup-homebrew@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
 
             - name: Detect changed formulae
               id: changed
@@ -43,7 +43,7 @@ jobs:
 
             - name: Upload SARIF
               if: steps.scan.outputs.sarif == 'true'
-              uses: github/codeql-action/upload-sarif@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4.39.4
+              uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
               with:
                 sarif_file: vulns.sarif
                 category: brew-vulns
