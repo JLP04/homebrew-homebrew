@@ -8,12 +8,13 @@ class Clamtk < Formula
     "BSD-3-Clause",
     any_of: ["GPL-1.0-or-later", "Artistic-2.0"],
   ]
-  revision 55
+  revision 58
   compatibility_version 1
   head "https://gitlab.com/dave_m/clamtk.git", branch: "master"
   livecheck do
-    url :stable
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
+    url "https://gitlab.com/dave_m/clamtk/-/raw/master/latest"
+    regex(/^(\d+(?:\.\d+)+)$/i)
+    strategy :page_match
   end
 
   bottle do
@@ -45,7 +46,7 @@ class Clamtk < Formula
   depends_on "glib"
   depends_on "gobject-introspection"
   depends_on "gtk+3"
-  depends_on "openssl@3"
+  depends_on "openssl@4"
   depends_on "perl"
 
   on_macos do
@@ -100,16 +101,16 @@ class Clamtk < Formula
     end
 
     resource "Clone" do
-      url "https://cpan.metacpan.org/authors/id/A/AT/ATOOMIC/Clone-0.50.tar.gz"
-      sha256 "f9732a4a857974db30905233589113003301b585b0cecda29a21cfba5bb014f9"
+      url "https://cpan.metacpan.org/authors/id/A/AT/ATOOMIC/Clone-0.51.tar.gz"
+      sha256 "f17f66fec97dacca67ac9585701d2d079cfc80539fe6e8160c201c4e55f67507"
       livecheck do
         url :url
       end
     end
 
     resource "URI" do
-      url "https://cpan.metacpan.org/authors/id/O/OA/OALDERS/URI-5.37.tar.gz"
-      sha256 "5a8750ddd8ee743d7cc89bebdd542a9b78a34023164ebe19dea0c248e121c21e"
+      url "https://cpan.metacpan.org/authors/id/O/OA/OALDERS/URI-5.40.tar.gz"
+      sha256 "ef5d2ef099a1a24a6e83ffe543de73337805d3d39c00b84fa205d725ad1a1b63"
       livecheck do
         url :url
       end
@@ -172,8 +173,8 @@ class Clamtk < Formula
     end
 
     resource "JSON" do
-      url "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/JSON-4.11.tar.gz"
-      sha256 "713bdbe724dbb915ed50265ffe47e079a511980cb2427aa19076788bb64c3182"
+      url "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/JSON-4.12.tar.gz"
+      sha256 "9a91c1ce0920c141c932bea0ed1dc7e9230e3a443b0da1c315b8086f1b3092cc"
       livecheck do
         url :url
       end
