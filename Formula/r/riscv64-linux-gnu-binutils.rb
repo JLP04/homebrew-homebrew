@@ -62,4 +62,3 @@ class Riscv64LinuxGnuBinutils < Formula
     assert_match "f()", shell_output("#{bin}/riscv64-linux-gnu-c++filt _Z1fv")
   end
 end
- 
