@@ -8,7 +8,7 @@ class Clamtk < Formula
     "BSD-3-Clause",
     any_of: ["GPL-1.0-or-later", "Artistic-2.0"],
   ]
-  revision 56
+  revision 57
   compatibility_version 1
   head "https://gitlab.com/dave_m/clamtk.git", branch: "master"
   livecheck do
@@ -149,16 +149,16 @@ class Clamtk < Formula
     end
 
     resource "IO::Socket::SSL" do
-      url "https://cpan.metacpan.org/authors/id/S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz"
-      sha256 "a0be800ff4852b1567ee5500e772417ad7a360abff80c01b5b875c15d44be832"
+      url "https://cpan.metacpan.org/authors/id/S/SU/SULLR/IO-Socket-SSL-2.100.tar.gz"
+      sha256 "7393c161e1b0195b4a7512527f901f78796a057e5e62abefa9c551ba8eeb9273"
       livecheck do
         url :url
       end
     end
 
     resource "Net::SSLeay" do
-      url "https://cpan.metacpan.org/authors/id/C/CH/CHRISN/Net-SSLeay-1.98.tar.gz"
-      sha256 "72c438275fe298494b057d4cf7d15832d24a4f3360d8511083b835de64d21401"
+      url "https://cpan.metacpan.org/authors/id/C/CH/CHRISN/Net-SSLeay-2.00.tar.gz"
+      sha256 "627696f75665d85f6ad0a1b46bbe1e2aec0d4e6a194d9b7168c81f477df8923f"
       livecheck do
         url :url
       end
