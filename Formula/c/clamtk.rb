@@ -19,12 +19,12 @@ class Clamtk < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/jlp04/homebrew"
-    manifest_sha256 "977610c5f0452d7a8daae1841055846dce78de225b129c279c4b1021beb7ba3d"
-    sha256 cellar: :any, arm64_golden_gate: "0598cbf4c23ae84bdda470461e16ccedfa1deadff311aa472738b0334b3f3eb5"
-    sha256 cellar: :any, arm64_tahoe:       "8878fc342db86c6ef5e19235b4dc066fad1d381974416cd4f2fad8142588934c"
-    sha256 cellar: :any, arm64_sequoia:     "616b0b6cdeae6e6e63cec0395782db80fecd0d990ff097785f810579a5858fbf"
-    sha256 cellar: :any, arm64_linux:       "e96f2852e9188e575ef484c1a74e28d18d2906a852d8214e41c1e4cac24b3ffb"
-    sha256 cellar: :any, x86_64_linux:      "6ba74d52020c4ac4ca9a50028df02ed6da95cf2edf9359dd5723c6e204dcc700"
+    manifest_sha256 "298bfc388711ae8946b175427c6a70f73793aed132656b61126cfe57ac416564"
+    sha256 cellar: :any, arm64_golden_gate: "738167b20817d2de816513efe7e798d6746465ea2e94a90fb6b55ee1cb44cde6"
+    sha256 cellar: :any, arm64_tahoe:       "bcb011700e7bc796796315121d3bba8a069960c491e2f46e5cd5456cad870b7b"
+    sha256 cellar: :any, arm64_sequoia:     "33f5e85967e7d42b64687e913bf0e09a131653e9d7182ff93a383ca94c1ba234"
+    sha256 cellar: :any, arm64_linux:       "14db351480a3c5135fd491772c6a7c58026b71776e8a56c0c7f7dadb7dbcf58c"
+    sha256 cellar: :any, x86_64_linux:      "3d1d6347ed505b1ec7745da35e4193fdae273ea77db1f7b937c2463b0a04f97d"
   end
   option "with-perlbrew", "Install using perlbrew's perl"
 
