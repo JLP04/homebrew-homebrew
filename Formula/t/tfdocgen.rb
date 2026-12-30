@@ -58,3 +58,4 @@ class Tfdocgen < Formula
     assert_path_exists testpath/"libs/libticables/trunk/docs/html/api.html"
   end
 end
+ 
