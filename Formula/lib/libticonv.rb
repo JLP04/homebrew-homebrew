@@ -68,3 +68,4 @@ class Libticonv < Formula
     system "./test"
   end
 end
+ 
