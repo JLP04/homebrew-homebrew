@@ -63,4 +63,3 @@ class Riscv32UnknownElfBinutils < Formula
     assert_match "f()", shell_output("#{bin}/riscv32-unknown-elf-c++filt _Z1fv")
   end
 end
- 
