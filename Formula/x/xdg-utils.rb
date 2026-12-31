@@ -13,12 +13,13 @@ class XdgUtils < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/jlp04/homebrew"
-    rebuild 5
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3872361bbb1005963c65e2cf45a76698110b6126645ee8b0b1299269f7066ca1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e22690c905fc47e224186e6928e40dd5d167893c7b9c532e82b0ec337464ef59"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9cacf94f9eb3b6e7a546374b2c028b406e858ae868614083b4a5db26236da69f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "46c3410a2b360685c089d6cfc88fc4570125d388179f58d3fcb117ab80b68e0c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "6fe4532524b97071ad55e369cd3cdee2f9dd3f52bc7b7afc60d3d7ffaa32c563"
+    rebuild 6
+    manifest_sha256 "984e26c62c733a95bec0f4776d5d5c39d7f3281cd5e39867fe880517d6fe43a5"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ac2c5da83e96f6b45e7320e927fcf9696dc4d05b01920a0134aa941a11c57e27"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3554122a10e70f36db269dcccbda7afb0476da0d813ba12715a35b7dd38de922"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5c1e4df9c59d47ed6645297b5258de7b0f2c3c820c9010f528fb9514055aa561"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "2764a7793c0f78579425704fd8e9957898619d4a561bdb635bdea33d73e147c8"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "775f33955cac5a16293a43acdb829ca161eb95ed054f699673106757cb953634"
   end
 
   depends_on "w3m" => :build
