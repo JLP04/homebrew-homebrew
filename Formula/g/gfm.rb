@@ -16,12 +16,13 @@ class Gfm < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/jlp04/homebrew"
-    rebuild 6
-    sha256 arm64_golden_gate: "bb5eff122b7f7b8179990e9934d0a9105c502f1c30e7a821f18a42625fd5c81b"
-    sha256 arm64_tahoe:       "cf15d70855c8dfd768422814c2357a094abd7cd2e5e5962bac0365c3042ca07f"
-    sha256 arm64_sequoia:     "74b8bfd207b90f820fdbed5814f7cd938c6cc1400654c45e56b9b86e3fa2bc87"
-    sha256 arm64_linux:       "e699d8a7f5059ce0017450df87fe3776926b9aa830a831f979eb2efd61b6ffbb"
-    sha256 x86_64_linux:      "5a27d378f19ef4fed8dfe01210c74921c0f8568d9f33ac5d0bdb22b3e2c7f945"
+    rebuild 7
+    manifest_sha256 "bb9898da777156a7e6b21a3f42561e881565e12ef9c7e9e1e16d48f53180fc41"
+    sha256 arm64_golden_gate: "6e964bc1d27895799a557cf7fec415293740adb4a60c1a41af82fe71fabd3d76"
+    sha256 arm64_tahoe:       "c4025e5f0f33b78b9bcafc6868ebc0efbf876c9868b4fede3c8bcc9676e51a6d"
+    sha256 arm64_sequoia:     "97009328db1dc58c304788b986f33e761ad6f678db0cb4181d9f445f5fcd78a3"
+    sha256 arm64_linux:       "0fdd1f5e748c54ea1a7f09a7a654eac11e87fec8968480ba8b7863845f59a7e3"
+    sha256 x86_64_linux:      "4dded326de066acb9d3c0c8c544dcb6e5ae14d37aa918a35c22d27f6fdfc9341"
   end
 
   depends_on "autoconf" => :build
