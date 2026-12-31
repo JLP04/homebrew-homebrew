@@ -8,12 +8,13 @@ class Libglade < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/jlp04/homebrew"
-    rebuild 9
-    sha256 arm64_golden_gate: "8984ee13f3a13030a4e6f884a070bd2310b76c89efa42be205587996473d9b75"
-    sha256 arm64_tahoe:       "e6f6f43de5eca08d0ae4e39b9791e0a93e742378c3ce7b19c188eb0c692f5396"
-    sha256 arm64_sequoia:     "c517d1277360b584434786abd7e9c8ea6716d2bdc9b4074498fe3e5dfd74b60a"
-    sha256 arm64_linux:       "c28c670a0903b628fe4064d30f6fc847f8414b6d35a7a5d9ede49ea1a8703978"
-    sha256 x86_64_linux:      "f0ce759b86130d5f1c9cfbc7079328dfa04507da4ef0987211b59b3a5a70f028"
+    rebuild 10
+    manifest_sha256 "8462c0b0ab1c628dae4cd9d5963da3af00c70aaa31bfc36aec60e75d7f3cbdde"
+    sha256 arm64_golden_gate: "2caba8aa4705aa6246aba99253e8f22cb4cdf0ffb74060a70e9bd126a9c92cc4"
+    sha256 arm64_tahoe:       "2455ae323796882c6302536caa952978b4716040c787863e414ffd817e8ced03"
+    sha256 arm64_sequoia:     "ba3c0e165f44343f8fbb43abafc4ead730b7d146e41e60a7f7ddc41bcc4ba011"
+    sha256 arm64_linux:       "0a5a360b5fde4cbb568af0672833f97f67c4a8256e356a0ab873d372710062c8"
+    sha256 x86_64_linux:      "643c393280359012d6212cb5ebc3205d20187249b8bcc5dbbd575c2970be36e0"
   end
 
   depends_on "pkgconf" => [:build, :test]
