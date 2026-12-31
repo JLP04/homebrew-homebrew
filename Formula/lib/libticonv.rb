@@ -16,12 +16,13 @@ class Libticonv < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/jlp04/homebrew"
-    rebuild 2
-    sha256 cellar: :any, arm64_golden_gate: "c3cc77284904a8d22a3baeb65bdbabdb741c66d3853a04dce361f4ce88f2fc38"
-    sha256 cellar: :any, arm64_tahoe:       "11bc56d5aa2e8ca5bf85d5f0aaedbed93e8e9cdca5fd8ef7167db0ee85e9ba76"
-    sha256 cellar: :any, arm64_sequoia:     "aed1ab60e5330cd4bbd706268b02ab8e1c7bc08d1d9bde596591c5d73540fb23"
-    sha256 cellar: :any, arm64_linux:       "ca2ccd30cb32f9c2bc790bf96283c6a373747c45ced0487c50998e6dc077a3ea"
-    sha256 cellar: :any, x86_64_linux:      "f2d3c170f890e0704553d4347b86bc9047c83b1f6350b1317a12a44e7b6364f4"
+    rebuild 3
+    manifest_sha256 "02811e1c52e1c92efa0118aac8879dcd2f7e83a8f35db6ff9a3e16d34e3fead5"
+    sha256 cellar: :any, arm64_golden_gate: "b1b5225f13de839ab1a7c639ac025d2730a44af94baadaa4bf8fed617858890f"
+    sha256 cellar: :any, arm64_tahoe:       "bbf44a1ecb92fd196ac2063fcd8aae9bb042a40034e27e72c2416ccf44870f3f"
+    sha256 cellar: :any, arm64_sequoia:     "b78f4c303c30037968da6e16912fa71f82bbde136bbcc2c9f66087eb34bbf742"
+    sha256 cellar: :any, arm64_linux:       "dbf9468916c3ab35069b49595cec6a4f0cee79eb6a46d662c390d6b75b9a7a9c"
+    sha256 cellar: :any, x86_64_linux:      "8c42ff259938acb0029ad58462de04645194fb1d6758356897aa3676813a1517"
   end
 
   depends_on "autoconf" => :build
