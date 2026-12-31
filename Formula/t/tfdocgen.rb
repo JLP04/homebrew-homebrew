@@ -15,12 +15,13 @@ class Tfdocgen < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/jlp04/homebrew"
-    rebuild 17
-    sha256 cellar: :any, arm64_golden_gate: "e5d8f3f2eac0714d3b42c045fd14ffb6d53e92622fac8dc254af436420937b97"
-    sha256 cellar: :any, arm64_tahoe:       "34e750e2dbf6209e70ab9f048d17ee614422495c22c2d325fc58b6ad6d4d2b10"
-    sha256 cellar: :any, arm64_sequoia:     "98e86e8d049b0e2cbda069c1347e959a1560c55455ec4c102b386e957e8fbe89"
-    sha256 cellar: :any, arm64_linux:       "7df83e2b1dc584114a42ea3fd138244ad1bd8c1a70dccdb05434aaf5a382ae16"
-    sha256 cellar: :any, x86_64_linux:      "aa01da3fee10409c1b998bd6f5fbe9e5a092a1dc140075851311c0ff13d8ccc7"
+    rebuild 18
+    manifest_sha256 "90ed7a4c30b888bff270ed14c853ce8702b4134bf5cd1f577a225afc8f010953"
+    sha256 cellar: :any, arm64_golden_gate: "f2c9ece85d0cb10c0c4ea41cad4e8ea3d5dc9c28c4360b3c248967d101eeb7af"
+    sha256 cellar: :any, arm64_tahoe:       "c47df8029c985646e8e2d40447013df671425055e827b4fb66348ac9d9130535"
+    sha256 cellar: :any, arm64_sequoia:     "beaaf9fbf37ce25c81a2a82accbf43d49d6c01ad4d6d713d639faf33f393b16c"
+    sha256 cellar: :any, arm64_linux:       "644d164863fe8bf03f4a10a3120baa38f1c481c1ce51a0e460d4ba0a3524aace"
+    sha256 cellar: :any, x86_64_linux:      "7f644519d036a465025e1fd4324a45c8a7e2ffe4163a92e8a17e45c787fbc7eb"
   end
 
   depends_on "autoconf" => :build
