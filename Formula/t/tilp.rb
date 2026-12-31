@@ -16,12 +16,13 @@ class Tilp < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/jlp04/homebrew"
-    rebuild 6
-    sha256 arm64_golden_gate: "f232ddb34c217748ebe6f7e4f0594857cba2e83f8a2629a58a68a650453f26a4"
-    sha256 arm64_tahoe:       "aa5c685e718cd222792b6a4758496541c5910ca9ee669e241f6c4a0c06d67aaa"
-    sha256 arm64_sequoia:     "f895545207557f8191affcbca4cd240f7aaf90823e2a41c56ce485231d8c51e5"
-    sha256 arm64_linux:       "f0db77adfbba944dda10076785de66b5ca9f0972acbb6126e94aa4fe599687c8"
-    sha256 x86_64_linux:      "d83d66228889a8edd897105160615cc7974e3c14b49a707b77a59b2414e3350d"
+    rebuild 7
+    manifest_sha256 "83f3a1868e950269ed75584b019d9034ba5ee1d2b3e54eb5191f9e9bcc1c910c"
+    sha256 arm64_golden_gate: "833f71e5073fad1570c4acd87b042bbd03f6dba0c1b1b19f9a0892df5605f2cc"
+    sha256 arm64_tahoe:       "bf5a2fd4a77ad1d2bac3f198b1eb4db04886490ee250f2e82073984c8cd73c0f"
+    sha256 arm64_sequoia:     "62457e156054500728119b2893e5ddcbb2b1e81d3cd067f506c199d698827c14"
+    sha256 arm64_linux:       "92728ea0f1cbbe90b6c59ea797531142a742b9a18f9b858188418ee619feae6f"
+    sha256 x86_64_linux:      "1f946042d1ddc6446b93ebd0cedf5a334d0c1b00309e7fd2ea67fcb5aa571378"
   end
 
   depends_on "autoconf" => :build
