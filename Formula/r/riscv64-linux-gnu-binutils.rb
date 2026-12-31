@@ -13,11 +13,13 @@ class Riscv64LinuxGnuBinutils < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/jlp04/homebrew"
-    sha256 arm64_golden_gate: "8639072541bf342ab308ab246f4594a4eb94fbdda5724b1659002a077a32b5bc"
-    sha256 arm64_tahoe:       "6fb27d0c37223c8f75e3a40b5f22ec3149af2713b75ef54b4627a1e495df13b9"
-    sha256 arm64_sequoia:     "288e690de3a5cf6797a3ccd9fa9098173d3b3bee4a2ce5ee5cf5bbd226004fe9"
-    sha256 arm64_linux:       "598563f3ecd337b4046b330d2ea2e65f0aea988ef9b261db767e74682d769e1c"
-    sha256 x86_64_linux:      "d09752a3f1b2a2a2a338fb7c648a760c21bb468ed2f55bf81a1e5c4285c9c766"
+    rebuild 1
+    manifest_sha256 "7c14d86ac91b73022c9fc0091f7e8d75453a2ec69aac6dd2c72e2206108d4f23"
+    sha256 arm64_golden_gate: "4362b61e8ef01148c1fa012adab4e8ee7c84a20cc3fbb289ec1cacb7bbe033f9"
+    sha256 arm64_tahoe:       "ffa7ef1be05a244b2cbd5eb2294d4896d592f11b81270077f722b2502b8add92"
+    sha256 arm64_sequoia:     "e694e880438da499f8ef353c4ec48f9874071c63e5b767c723e2a97857efa19f"
+    sha256 arm64_linux:       "560914cc91aa2d54b19d7dde3ed3f1695d7104edf1cc1e9483cfa3a43e36e32b"
+    sha256 x86_64_linux:      "418914aa0eddf25cb56035d3507f255e6ce5d5bae342da3576723aa9c6d09486"
   end
 
   depends_on "pkgconf" => :build
